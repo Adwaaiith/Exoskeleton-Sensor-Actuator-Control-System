@@ -28,9 +28,7 @@ path only**.
 -   Demonstrate safe stopping outside the defined joint-angle limits.
 -   Verify operation using the TinkerCAD Serial Monitor.
 
-## System Block Diagram
 
-![System Block Diagram](block%20diagram.png)
 
 ### Signal Flow
 
