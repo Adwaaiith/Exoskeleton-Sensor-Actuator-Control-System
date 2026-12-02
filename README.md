@@ -1,6 +1,6 @@
 # Exoskeleton Sensor & Actuator Control System
 
-A Wokwi-based simulation of a **single lower-limb exoskeleton joint
+A TinkerCAD-based simulation of a **single lower-limb exoskeleton joint
 control system** using a joint-position sensor, Arduino Uno, L293D motor
 driver, and DC motor actuator.
 
@@ -26,7 +26,7 @@ path only**.
 -   Generate a motor command using PWM and direction signals.
 -   Drive a DC motor through an L293D H-bridge.
 -   Demonstrate safe stopping outside the defined joint-angle limits.
--   Verify operation using the Wokwi Serial Monitor.
+-   Verify operation using the TinkerCAD Serial Monitor.
 
 ## System Block Diagram
 
@@ -123,7 +123,7 @@ For a selected 0--160° angle range:
 ```
 
 The exact mapping should match the angle range implemented in the final
-Wokwi sketch.
+TinkerCAD sketch.
 
 ## Interface
 
@@ -162,7 +162,7 @@ powering the Arduino sensor/control electronics.
 
 ## Simulation
 
-The project is implemented in **Wokwi**.
+The project is implemented in **TinkerCAD**.
 
 The potentiometer can be adjusted to simulate different joint positions.
 The Arduino calculates the corresponding angle and reports the
@@ -287,38 +287,6 @@ characteristics, and duty cycle.
                      Reverse Assistance
 ```
 
-## Project Structure
-
-A suggested GitHub repository structure is:
-
-``` text
-exoskeleton-joint-control/
-│
-├── README.md
-├── src/
-│   └── sketch.ino
-│
-├── docs/
-│   ├── block-diagram.png
-│   └── report.pdf
-│
-└── screenshots/
-    ├── assist-extension.png
-    ├── neutral-zone.png
-    ├── assist-flexion.png
-    └── out-of-bounds.png
-```
-
-## How to Run
-
-1.  Open the project in Wokwi.
-2.  Load the Arduino sketch.
-3.  Start the simulation.
-4.  Adjust the potentiometer to change the simulated joint angle.
-5.  Observe the DC motor response.
-6.  Open the Serial Monitor.
-7.  Verify the displayed angle, state, and motor action.
-8.  Test the low and high angle safety boundaries.
 
 ## Results
 
@@ -342,7 +310,7 @@ experimentally validated in this simulation.
 
 ## Conclusion
 
-The Wokwi implementation demonstrates a basic embedded control
+The TinkerCAD implementation demonstrates a basic embedded control
 architecture for a lower-limb exoskeleton joint. The Arduino processes
 joint-position feedback and controls a DC motor through an L293D
 H-bridge. The defined angle regions provide extension assistance,
@@ -350,7 +318,3 @@ neutral standby, flexion assistance, and safety shutdown at the limits.
 
 ------------------------------------------------------------------------
 
-### Project Type
-
-**Embedded Systems \| Biomedical Electronics \| Exoskeleton Control \|
-Motor Control \| Wokwi Simulation**
